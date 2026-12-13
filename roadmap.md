@@ -1,4 +1,5 @@
 # Career adventure
+
 - [x] Point Explore Portfolio to the supplied official site and refresh the game welcome/menu presentation; navigation, Start Game and pause checked in-browser, 13 tests passed.
 - [x] Clean up crowded pixel graphics and verify the reported stuck/completion flow at the user's screen size. Completion closes, map clicks no longer reach buildings underneath, next-level movement works, and all seven routes pass.
 - [x] Recreate the screenshot as a playable 2D pixel-art adventure with seven career destinations and shared accurate content.

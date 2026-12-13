@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -7,9 +8,11 @@
 >
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
+
 <!-- LOVABLE:END -->
 
 ## Application architecture
+
 - Keep the Phase 1 voxel starting island and sunset scenery in a separate merged-geometry module; retain existing player physics, district coordinates and progression while refining the environment.
 - Use a dynamically imported Phaser Arcade scene for the active pixel-art game, with artwork, gameplay state and React HUD separated; retain the original 3D modules to preserve earlier work without mixing renderers.
 - Keep pixel-world layouts, original enemy behavior and pure combat rules in separate modules; enemy overlaps never physically push the player, and mandatory paths remain independent of temporary platforms and power-ups.
